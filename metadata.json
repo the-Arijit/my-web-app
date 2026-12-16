@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Mango Leaf - Malda",
+  "description": "Hotel Mango Leaf: Premier 3-star hotel, multi-cuisine restaurant, mini-banquet, and parsed tariff & amenities tables in Rathbari, Malda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

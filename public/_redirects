@@ -1,0 +1,9 @@
+# Clean URL routes for Cloudflare Pages static hosting
+/stays      /index.html   200
+/rooms      /index.html   200
+/dining     /index.html   200
+/banquet    /index.html   200
+/location   /index.html   200
+/tables     /index.html   200
+/data       /index.html   200
+/*          /index.html   200
